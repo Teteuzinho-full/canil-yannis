@@ -1,0 +1,16 @@
+CANIL YANNIS DO OESTE — AMOSTRA DO SITE (somente visualização)
+
+Como abrir:
+  1. Descompacte a pasta inteira (não abra de dentro do .zip).
+  2. Dê dois cliques no arquivo  index.html  (abre no navegador).
+
+O que é:
+  Uma cópia estática do site com o conteúdo atual (textos, fotos, vídeos e logos).
+  Não tem painel administrativo e não usa banco de dados.
+
+Limites desta amostra:
+  - Nada é salvo: o formulário de contato e os botões só abrem o WhatsApp.
+  - As fontes (Google Fonts) precisam de internet; sem internet o visual muda um pouco.
+  - A estatística de visitas e o painel não existem aqui.
+  - O filtro por sexo em "Rottweilers" não funciona nesta amostra.
+  - Para mudar textos ou imagens, use o site completo com o painel.
